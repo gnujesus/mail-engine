@@ -15,6 +15,8 @@ class ThreadPool{
 public:
 /**
  * @brief m_num_threads => The total number of worker threads available in the pool.
+ *				(this value should be considered only a hint)
+ *				(c++ can't guarantee this threads aren't busy with other things)
  */
 	ThreadPool(std::size_t m_num_threads = std::thread::hardware_concurrency());
 
